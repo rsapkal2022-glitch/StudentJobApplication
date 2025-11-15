@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|c:\\users\\lenovo\\source\\repos\\studentjobapplication\\studentjobapplication\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|solutionrelative:studentjobapplication\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|c:\\users\\lenovo\\source\\repos\\studentjobapplication\\studentjobapplication\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|solutionrelative:studentjobapplication\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|c:\\users\\lenovo\\source\\repos\\studentjobapplication\\studentjobapplication\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|solutionrelative:studentjobapplication\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|c:\\users\\lenovo\\source\\repos\\studentjobapplication\\studentjobapplication\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|solutionrelative:studentjobapplication\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|c:\\users\\lenovo\\source\\repos\\studentjobapplication\\studentjobapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|solutionrelative:studentjobapplication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|c:\\users\\lenovo\\source\\repos\\studentjobapplication\\studentjobapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|solutionrelative:studentjobapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|c:\\users\\lenovo\\source\\repos\\studentjobapplication\\studentjobapplication\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F7E3FEC-C148-427B-9F06-3B6D8C07908F}|StudentJobApplication\\StudentJobApplication.csproj|solutionrelative:studentjobapplication\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentJobApplication\\appsettings.json",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\appsettings.json",
+              "RelativeToolTip": "StudentJobApplication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T17:03:09.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentJobApplication\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Models\\Student.cs",
+              "RelativeToolTip": "StudentJobApplication\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T17:02:24.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "StudentJobApplication\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Services\\StudentService.cs",
+              "RelativeToolTip": "StudentJobApplication\\Services\\StudentService.cs",
+              "ViewState": "AgIAAAoAAADQmZmZmXk8wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T17:02:16.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "StudentJobApplication\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "StudentJobApplication\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T17:01:44.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "StudentJobApplication\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "StudentJobApplication\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAJgAAAAACDMzMzPrv6gAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T17:11:45.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Program.cs",
+              "RelativeDocumentMoniker": "StudentJobApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Program.cs",
+              "RelativeToolTip": "StudentJobApplication\\Program.cs",
+              "ViewState": "AgIAAB4AAAAAaWZmZqYowBkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T19:20:21.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentJobApplication\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\StudentJobApplication\\StudentJobApplication\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentJobApplication\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAEQAAAAAl5mZmZkTwEMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-07T14:46:26.238Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

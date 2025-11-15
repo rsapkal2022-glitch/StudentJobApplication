@@ -1,0 +1,182 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+
+
+    <script>
+         //1
+        for (var i = 0; i < 3; i++) {
+            setTimeout(() => console.log(i), 0);
+            }
+
+        for(let i=0;i<3;i++)
+        {
+            setTimeout(()=> console.log(i),100);
+        }
+        //2
+        const nums = [1,2,3];
+        const result = nums.map(x => { x * 2 });
+        const Results =nums.map(x=>x*2);
+        const Result = nums.map(x=>{return x*2});
+
+        //3
+        const a=5;
+        if (a === "5") console.log("match");
+
+        //4
+        return new Promise((res, rej) =>
+        {
+          fetch(url).then(data => data.json());
+        });
+
+        return new Promise((res, rej) =>
+        {
+          fetch(url)
+          .then(r => r.json())
+          .then(data=>res(data))
+          .then(Error=>rej(Error));
+
+        });
+
+
+        const copy = arr;
+        copy.push(100);
+
+        const copy = [...arr];
+
+
+        const obj = 
+        {
+          name: "Rupali",
+          show() {
+            setTimeout(function () {
+              console.log(this.name);
+            }, 100);
+          }
+        };
+        obj.show();
+        const obj =
+        {
+          name: "Rupali",
+          show() {
+            setTimeout(()=> console.log(this.name), 100);
+          }
+        };
+        obj.show();
+
+
+
+        const filtered = items.filter(item => 
+        {
+          item.age > 18;
+        });
+        const filtered = items.filter(item =>item.age > 18);
+
+
+        JSON.parse("{name: 'abc'}");
+        JSON.parse('{"name": "abc"}');
+
+
+        if (value === NaN) console.log("nan");
+        if(isNaN(value)) console.log("nan");
+
+
+        function sum(a, b = a) 
+        {
+          return a + b;
+        }
+        sum(); // NaN
+        function sum(a=0, b = a)
+        {
+          return a + b;
+        }
+        sum(); // NaN
+
+
+
+        console.log("5" - 2);  // 3
+        console.log("5" + 2);  // "52"
+        console.log(Number("5") - 2);  // 3
+        console.log(Number("5") + 2);  // "52"
+
+
+        const result = arr.reduce((a,b) => a + b);
+        const result = arr.reduce((a,b) => a + b , 0);
+
+
+        function add(arr) 
+        {
+          arr.push(10);
+          return arr;
+        }
+        function add(arr) 
+        {
+            return [...arr, 10];
+        }
+
+
+        async function load() 
+        {
+          const data = fetch("/api/users");
+          return data.json();
+        }
+        async function load() 
+        {
+          const data = await fetch("/api/users");
+          return await data.json();
+        }
+
+
+        arr.sort();
+        arr.sort((a, b) => a - b);
+
+
+        const { name } = person; // person might be undefined
+        const { name } = person || { };
+
+        const obj = { ...null };
+        const obj = { ...(data || {}) };
+
+
+        try {
+          setTimeout(() => JSON.parse("bad"), 100);
+        } catch(e) {
+          console.log("error");
+        }
+        
+          setTimeout(() => 
+          {
+              try
+              {
+                  JSON.parse("abc");
+              }
+              catch(e)
+              {
+                    console.log("error");
+              }
+          },100
+        );
+
+
+
+        arr.forEach(x => 
+        {
+          if (x === 5) break;
+        });
+        for(let x of arr)
+        {
+          if (x === 5) break;
+        };
+
+
+        if ("Hello World".includes("hello")) console.log("yes");
+        if ("Hello World".toLowerCase().includes("hello")) console.log("yes");
+
+
+
+
+
+    
+    </script>
+}

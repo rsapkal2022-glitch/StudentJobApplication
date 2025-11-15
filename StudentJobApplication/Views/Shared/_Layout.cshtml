@@ -1,0 +1,168 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - StudentJobApplication</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/StudentJobApplication.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">StudentJobApplication</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+    <div>
+        <h2 style="text-align:center">Registration</h2>
+    </div>
+    <div>
+
+    </div>
+    <div class="myFormStyle">
+        <div>
+            <input id="FirstName" placeholder="enter first name" />
+            <input id="LastName" placeholder="enter last name" />
+            <input id="Email" placeholder="enter email" />
+            <input id="DOB" type="date" />
+            <input id="Password" placeholder="enter Password" />
+
+            <button onclick="RegisterStudent()">Submit</button>
+
+            <button onclick="getStudents()">Get Students</button>
+        </div>
+        <div>
+            <div id="studentsList"></div>
+
+        </div>
+            <input id="LoginEmail" placeholder="email" />
+            <input id="LoginPassword" placeholder="password" />
+        <button onclick="LoginStudent()"> Login </button>
+        <div>
+            <div id="loginMessage">
+            </div>
+        </div>
+              
+    </div>
+    
+
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            &copy; 2025 - StudentJobApplication - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+    <script>
+
+       
+        async function RegisterStudent()
+        {
+            const first = document.getElementById("FirstName").value;
+            const last = document.getElementById("LastName").value;
+            const email = document.getElementById("Email").value;
+            const dob = document.getElementById("DOB").value;
+            const password = document.getElementById("Password").value;
+            console.log(first, email,last,password,dob); //Debug
+
+            const res= await fetch("/api/student/register-student",{
+                method:"POST",
+                headers:{"Content-Type":"application/json"},
+                body:JSON.stringify({
+                    FirstName:first,
+                    Email:email,
+                    LastName:last,
+                    PasswordHash:password,
+                    DOB:dob,
+                })
+
+            })
+            alert(await res.text());
+        }
+        async function LoginStudent()
+        {
+            const email = document.getElementById("LoginEmail").value;
+            const password = document.getElementById("LoginPassword").value;
+
+            const res = await fetch("/api/student/login",{
+                method: "POST",
+                headers: {"Content-Type":"application/json"},
+                body: JSON.stringify({
+                    Email:email,
+                    PasswordHash:password,
+                })
+            });
+            const data = await res.json();
+               
+            //alert("Login successful");
+            document.getElementById("loginMessage").innerHTML = data.message;
+
+            // ✅ Optional: Add color based on success/failure
+            if (data.status === true) 
+            {
+                document.getElementById("loginMessage").style.color = "green";
+                // redirect if successful
+                // window.location.href = "/Home/NextPage";
+            } 
+            else 
+            {
+                document.getElementById("loginMessage").style.color = "red";
+            }
+        
+               
+        }
+        async function getStudents() 
+        {
+            const res = await fetch("/api/student");
+            if (!res.ok) {
+            alert("Error fetching students");
+            return;
+            }
+            const data = await res.json();
+
+            // Build HTML
+            let record = "<ul>";
+            data.forEach(s => {
+                record += `
+                    <li>
+                        ${s.firstName} ${s.lastName} — ${s.email}
+                    </li>
+                `;
+            });
+            record += "</ul>";
+
+            document.getElementById("studentsList").innerHTML = record;
+            console.log(data);
+        }
+
+    </script>
+</body>
+</html>
